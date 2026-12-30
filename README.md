@@ -122,6 +122,7 @@ Android Developer @ NetSet Software Pvt Ltd, Mohali             Sep 2021 — May
 ```
 
 ---
+---
 
 ### 🌟 Featured Projects
 
