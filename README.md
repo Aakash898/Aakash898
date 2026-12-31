@@ -120,8 +120,6 @@ Android Developer @ NetSet Software Pvt Ltd, Mohali             Sep 2021 — May
   ├─ Reduced crash rate 60% with Crashlytics-driven root-cause fixes
   └─ 80%+ test coverage on critical modules (JUnit, Mockito, Espresso)
 ```
-
----
 ---
 
 ### 🌟 Featured Projects
